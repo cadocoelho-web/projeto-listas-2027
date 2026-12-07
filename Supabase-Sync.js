@@ -1,5 +1,5 @@
 
-// supabase-sync.js - Projeto Listas 2027
+// Supabase-Sync.js - Projeto Listas 2027
 // Carrega qualificacoes do Supabase e atualiza os cards na tela (Vercel/GitHub)
 (function(){
   var URL = "https://mbkwnkagdqkdpavdbrf.supabase.co/rest/v1/qualificacoes?select=codigo,dados";
